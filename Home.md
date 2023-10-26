@@ -5,7 +5,7 @@
     
 >  馬太6:19-34   
 
-* [2.超然的神蹟]()
+* [2.超然的神蹟](https://github.com/danieltwlin/Sunday-School/wiki/2.%E8%B6%85%E7%84%B6%E7%9A%84%E7%A5%9E%E8%B9%9F)
 
 >  馬可1:40-2:12
 
